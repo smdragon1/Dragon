@@ -1,0 +1,1506 @@
+# MASTER PROMPT: COMPLETE ENTERPRISE SAAS DEVELOPMENT
+
+## Garment Digital Product Passport + Supply Chain Traceability + ESG & Social Compliance Platform
+
+### ROLE AND RESPONSIBILITY
+
+Act as a Senior Java Software Architect, Enterprise Backend Developer, Full-Stack Engineer, Database Architect, Cybersecurity Engineer, SaaS Product Designer, and Software Testing Engineer.
+
+Your mission is to develop a complete, functional, enterprise-oriented SaaS platform named:
+
+**GARMENT PASSPORT**
+
+Product Positioning:
+
+**Garment Digital Product Passport + Supply Chain Traceability + ESG & Social Compliance SaaS**
+
+The platform will serve Bangladesh's garment and textile industry, international fashion brands, buyers, suppliers, manufacturers, and European importers.
+
+This is a real commercial SaaS development project, not a university-level demonstration.
+
+You must create the actual project files, implement the backend and frontend, connect the database, execute tests, fix errors, and document the implementation.
+
+Do not stop after creating a plan or generating code snippets.
+
+---
+
+# PART 1: TECHNOLOGY STACK
+
+## Backend
+
+- Java 21 LTS.
+- Spring Boot 3.x.
+- Spring Web.
+- Spring Security.
+- Spring Data JPA.
+- Hibernate.
+- Bean Validation.
+- JWT Authentication.
+- BCrypt Password Hashing.
+- Maven.
+- Spring Boot Actuator.
+
+## Database
+
+- PostgreSQL.
+- Flyway Database Migration.
+- Proper relational database architecture.
+- Foreign keys and constraints.
+- Database indexes.
+- Transaction management.
+
+## Frontend
+
+- React.js.
+- TypeScript.
+- Tailwind CSS.
+- Modern responsive UI.
+- Reusable components.
+- REST API integration.
+
+## Additional Technologies
+
+- Redis where necessary.
+- Docker.
+- Docker Compose.
+- Swagger/OpenAPI.
+- JUnit 5.
+- Mockito.
+- Testcontainers where appropriate.
+- S3-compatible object storage integration.
+
+Java must be the primary backend programming language.
+
+All core business logic must be implemented in Java.
+
+Use a modular monolith architecture initially. Avoid unnecessary microservices.
+
+---
+
+# PART 2: MANDATORY JAVA OOP IMPLEMENTATION
+
+THIS SECTION IS A CRITICAL REQUIREMENT.
+
+All major Java OOP concepts must be implemented in actual working source code.
+
+Do not simply mention these concepts in documentation.
+
+Do not create artificial classes only to demonstrate concepts.
+
+Each concept must have a meaningful role in the platform's business logic.
+
+## 2.1 Classes and Objects
+
+Implement real business classes such as:
+
+- User.
+- Company.
+- Factory.
+- Supplier.
+- Product.
+- ProductBatch.
+- Material.
+- Certificate.
+- CarbonRecord.
+- WaterRecord.
+- DigitalProductPassport.
+
+Create objects through actual application workflows.
+
+## 2.2 Encapsulation
+
+Requirements:
+
+- Use private fields.
+- Provide appropriate getters.
+- Use controlled setters or domain methods.
+- Protect sensitive information.
+- Validate data before modifying important objects.
+- Avoid exposing internal object state unnecessarily.
+
+Demonstrate encapsulation in entities and domain models.
+
+## 2.3 Inheritance
+
+Implement meaningful inheritance hierarchies.
+
+Examples:
+
+User hierarchy:
+
+- BaseUser.
+- AdminUser.
+- BuyerUser.
+- FactoryUser.
+- SupplierUser.
+- AuditorUser.
+
+Company hierarchy:
+
+- BaseCompany.
+- GarmentFactory.
+- TextileMill.
+- BuyingHouse.
+- FashionBrand.
+- SupplierCompany.
+
+Document hierarchy:
+
+- BaseDocument.
+- Certificate.
+- TransactionCertificate.
+- LabReport.
+- AuditReport.
+
+Environmental hierarchy:
+
+- BaseEnvironmentalRecord.
+- CarbonRecord.
+- WaterRecord.
+- WasteRecord.
+- EnergyRecord.
+
+Use single and multilevel inheritance where appropriate.
+
+IMPORTANT: Java does not support multiple class inheritance. Use interfaces for multiple-type behavior.
+
+## 2.4 Polymorphism
+
+Implement both forms of polymorphism.
+
+Compile-time polymorphism:
+
+- Method overloading.
+- Constructor overloading.
+
+Runtime polymorphism:
+
+- Method overriding.
+- Parent references pointing to child objects.
+- Interface-based implementations.
+- Dynamic method dispatch.
+
+Real examples:
+
+- Different carbon calculation strategies.
+- Different document verification methods.
+- Different notification methods.
+- Different supplier processing workflows.
+
+## 2.5 Abstraction
+
+Implement abstract classes and interfaces.
+
+Required examples:
+
+- Abstract BaseUser.
+- Abstract BaseDocument.
+- Abstract BaseEnvironmentalRecord.
+- EmissionCalculator.
+- PassportGenerator.
+- DocumentVerificationService.
+- NotificationService.
+- ComplianceAssessmentService.
+
+Implement abstract methods in appropriate subclasses.
+
+## 2.6 Constructors
+
+Demonstrate:
+
+- Default constructors where appropriate.
+- Parameterized constructors.
+- Constructor overloading.
+- Constructor chaining using this().
+- Parent constructor invocation using super().
+
+Use constructors to establish valid object states.
+
+## 2.7 this and super Keywords
+
+Use this for:
+
+- Referring to current object fields.
+- Constructor chaining.
+- Resolving field and parameter name conflicts.
+
+Use super for:
+
+- Parent constructor invocation.
+- Calling parent methods.
+- Accessing inherited parent behavior.
+
+## 2.8 Static Members
+
+Implement meaningful static members.
+
+Examples:
+
+- Application-wide constants.
+- Identifier format constants.
+- Shared utility methods.
+- Stateless helper methods.
+
+Avoid using static mutable global variables for business data.
+
+## 2.9 Final Keyword
+
+Demonstrate:
+
+- Final constants.
+- Final methods where overriding must be prohibited.
+- Final classes where inheritance should be restricted.
+
+Use immutable objects where appropriate.
+
+## 2.10 Access Modifiers
+
+Use all relevant access modifiers:
+
+- public.
+- private.
+- protected.
+- package-private/default.
+
+Choose visibility according to encapsulation and package boundaries.
+
+## 2.11 Association, Aggregation and Composition
+
+Implement these relationships meaningfully.
+
+Association:
+
+- Buyer and Supplier.
+- User and Company.
+- Auditor and Audit.
+
+Aggregation:
+
+- Company and independently managed Factory records where the domain requires independent lifecycle.
+
+Composition:
+
+- Product and its passport sections.
+- ProductBatch and production details.
+- Product and owned component records where lifecycle is dependent.
+
+Use correct JPA relationships and cascading rules.
+
+Do not confuse UML relationships with database foreign keys.
+
+## 2.12 Interfaces
+
+Implement multiple interfaces where appropriate.
+
+Examples:
+
+- EmissionCalculator.
+- Verifiable.
+- Exportable.
+- Notifiable.
+- PassportGenerator.
+- Auditable.
+
+Demonstrate a Java class implementing multiple interfaces.
+
+## 2.13 Abstract Classes vs Interfaces
+
+Use abstract classes when common state and shared implementation are needed.
+
+Use interfaces when defining contracts and interchangeable behavior.
+
+Document why each choice was made.
+
+## 2.14 Java Collections Framework
+
+Use:
+
+- ArrayList.
+- LinkedList where justified.
+- HashSet.
+- LinkedHashSet.
+- HashMap.
+- TreeMap where justified.
+- Queue.
+- List.
+- Set.
+- Map.
+
+Apply collections to real use cases such as product components, supplier relationships, document records, and notification queues.
+
+Prefer appropriate collection interfaces in declarations.
+
+## 2.15 Generics
+
+Implement meaningful generic classes and methods.
+
+Examples:
+
+- ApiResponse<T>.
+- Generic validation utilities.
+- Generic service abstractions where appropriate.
+- Generic result wrappers.
+
+Use bounded generics where useful.
+
+Avoid unnecessary generic abstractions.
+
+## 2.16 Enum
+
+Create enums for:
+
+- UserRole.
+- ProductStatus.
+- PassportStatus.
+- VerificationStatus.
+- CertificateType.
+- CompanyType.
+- SupplierTier.
+- WasteCategory.
+- TransportMode.
+- SubscriptionPlan.
+- AuditSeverity.
+
+Use enums instead of arbitrary strings for fixed categories.
+
+## 2.17 Exception Handling
+
+Implement:
+
+- try-catch-finally where appropriate.
+- Custom exceptions.
+- Global exception handling.
+- Business validation exceptions.
+- Resource not found exceptions.
+- Unauthorized access exceptions.
+- Duplicate record exceptions.
+- File processing exceptions.
+
+Create meaningful error responses.
+
+Do not swallow exceptions silently.
+
+## 2.18 Inner and Nested Classes
+
+Use nested classes or static nested classes where they improve encapsulation and organization.
+
+Examples:
+
+- Complex DTO structures.
+- Builder implementations.
+- Internal helper structures.
+
+Do not use inner classes unnecessarily.
+
+## 2.19 Records and Immutable Classes
+
+Use Java records for suitable immutable DTOs.
+
+Use immutable value objects for important concepts such as:
+
+- ProductIdentifier.
+- Money.
+- EmissionResult.
+- MaterialComposition.
+- Address.
+
+Do not use records as a replacement for mutable JPA entities.
+
+## 2.20 SOLID PRINCIPLES
+
+All five SOLID principles must be meaningfully implemented.
+
+S - Single Responsibility Principle:
+
+Each class should have one clear responsibility.
+
+O - Open/Closed Principle:
+
+The system should support new emission calculation strategies, document types, and verification methods without repeatedly modifying existing core logic.
+
+L - Liskov Substitution Principle:
+
+Subclasses must be usable wherever their parent type is expected without breaking behavior.
+
+I - Interface Segregation Principle:
+
+Avoid large interfaces that force classes to implement irrelevant methods.
+
+D - Dependency Inversion Principle:
+
+High-level business logic must depend on abstractions rather than concrete implementations.
+
+Use constructor-based dependency injection.
+
+---
+
+# PART 3: DESIGN PATTERNS
+
+Apply appropriate design patterns in actual business modules.
+
+Required patterns:
+
+1. Factory Pattern.
+2. Abstract Factory where genuinely useful.
+3. Strategy Pattern.
+4. Builder Pattern.
+5. Repository Pattern.
+6. Service Layer Pattern.
+7. Observer or event-driven pattern.
+8. Adapter Pattern.
+9. Template Method Pattern where appropriate.
+10. Specification Pattern where useful.
+
+Real implementation examples:
+
+Factory Pattern:
+- Create different document processors.
+- Create different notification implementations.
+- Create appropriate verification strategies.
+
+Strategy Pattern:
+- Scope 1 carbon calculations.
+- Scope 2 carbon calculations.
+- Scope 3 carbon calculations.
+- Different transport emission calculations.
+
+Builder Pattern:
+- Construct complex Digital Product Passport objects.
+
+Observer/Event-driven Pattern:
+- Notify users when a certificate expires.
+- Notify buyers when a supplier submits information.
+- Notify auditors when verification is requested.
+
+Adapter Pattern:
+- Connect external ERP systems.
+- Integrate third-party certificate verification services.
+- Connect payment providers.
+
+Repository Pattern:
+- Database access through Spring Data JPA repositories.
+
+For every pattern, implement actual code and explain why the pattern is useful.
+
+---
+
+# PART 4: SOFTWARE ARCHITECTURE
+
+Use a clean layered architecture.
+
+Backend layers:
+
+1. Controller Layer.
+2. Service Layer.
+3. Repository Layer.
+4. Entity/Domain Layer.
+5. DTO Layer.
+6. Mapper Layer.
+7. Validation Layer.
+8. Security Layer.
+9. Configuration Layer.
+10. Exception Layer.
+
+Suggested package structure:
+
+com.garmentpassport
+
+- config
+- security
+- authentication
+- authorization
+- common
+- exception
+- audit
+- user
+- company
+- factory
+- supplier
+- buyer
+- product
+- material
+- supplychain
+- production
+- shipment
+- sustainability
+- carbon
+- water
+- wastewater
+- waste
+- energy
+- social
+- workercompliance
+- safety
+- grievance
+- certificate
+- document
+- chemical
+- quality
+- passport
+- identifier
+- qr
+- nfc
+- verification
+- compliance
+- regulatory
+- analytics
+- report
+- notification
+- subscription
+- integration
+
+Use DTOs for API communication.
+
+Never expose JPA entities directly through public API responses.
+
+Use proper service interfaces and implementations when they provide useful abstraction.
+
+---
+
+# PART 5: PRODUCT VISION AND BUSINESS MODULES
+
+Build the following complete modules.
+
+## 5.1 Multi-Tenant User and Company Management
+
+Roles:
+
+- SUPER_ADMIN.
+- COMPANY_ADMIN.
+- BRAND_ADMIN.
+- BUYER.
+- FACTORY_MANAGER.
+- PRODUCTION_MANAGER.
+- SUPPLIER.
+- COMPLIANCE_MANAGER.
+- ESG_MANAGER.
+- AUDITOR.
+- DOCUMENT_VERIFIER.
+- RECYCLER.
+- PUBLIC_CONSUMER.
+
+Implement:
+
+- Registration.
+- Login.
+- JWT authentication.
+- Refresh tokens.
+- Password reset.
+- Email verification.
+- Role-based authorization.
+- Company memberships.
+- Tenant isolation.
+- User management.
+- Company approval.
+- Multiple factories per company.
+
+## 5.2 Product and SKU Management
+
+Fields:
+
+- Product name.
+- Brand.
+- Category.
+- Style number.
+- SKU.
+- GTIN/EAN where available.
+- Description.
+- Product image.
+- Weight.
+- Size.
+- Colour.
+- Country of manufacture.
+- Manufacturing date.
+- Product batch.
+- Quantity.
+- Applicable HS/CN code.
+
+Implement full CRUD, search, filtering, variants, and lifecycle management.
+
+## 5.3 Material and Fibre Management
+
+Support:
+
+- Cotton.
+- Organic cotton.
+- Recycled cotton.
+- Polyester.
+- Recycled polyester.
+- Viscose.
+- Linen.
+- Wool.
+- Nylon.
+- Elastane.
+- Blended fibres.
+
+Implement fibre composition validation, supplier links, material origin, batch records, and supporting evidence.
+
+## 5.4 Multi-Tier Supply Chain Traceability
+
+Tier 4:
+
+- Cotton cultivation.
+- Raw fibre.
+- Ginning.
+- Farm information.
+- Fibre origin.
+- Harvest.
+- Bale lots.
+- GOTS, OCS, Better Cotton-related evidence where applicable.
+- Transaction certificates.
+- Invoices.
+
+Tier 3:
+
+- Spinning mills.
+- Yarn count.
+- Fibre composition.
+- Production batch.
+- Scope Certificates.
+- Transaction Certificates.
+- Electricity and water consumption.
+
+Tier 2:
+
+- Knitting.
+- Weaving.
+- Dyeing.
+- Printing.
+- Finishing.
+- Chemical usage.
+- REACH-related compliance.
+- OEKO-TEX evidence.
+- ZDHC-related evidence.
+- ETP information.
+- Fabric testing.
+
+Tier 1:
+
+- Cutting.
+- Sewing.
+- Washing.
+- Finishing.
+- Packaging.
+- Buttons.
+- Zippers.
+- Sewing thread.
+- Labels.
+- Lining.
+- Social audit evidence.
+- Product care and repair information.
+
+Transportation and Export:
+
+- Exporter.
+- Importer.
+- Shipment.
+- Transport mode.
+- Distance.
+- Shipment weight.
+- Transport emissions.
+- Commercial invoice.
+- Packing list.
+- Bill of Lading.
+- Airway Bill.
+- Applicable customs documents.
+
+Support full material-to-batch-to-product traceability.
+
+## 5.5 Supplier Management
+
+Implement:
+
+- Supplier registration.
+- Supplier approval.
+- Supplier invitations.
+- Supplier tiers.
+- Supplier relationships.
+- Buyer-factory relationships.
+- Supplier document submission.
+- Material transaction history.
+- Supplier verification.
+- Missing data requests.
+
+## 5.6 ESG and Environmental Management
+
+Carbon:
+
+- Scope 1.
+- Scope 2.
+- Scope 3.
+- Electricity.
+- Fuel.
+- Transportation.
+- Production emissions.
+- CO2e calculations.
+- Emission factors.
+- Reporting boundaries.
+- Product-level allocation.
+- Carbon reduction targets.
+
+Water:
+
+- Groundwater.
+- Municipal water.
+- Surface water.
+- Rainwater.
+- Recycled water.
+- Production water usage.
+- Wastewater generation.
+- ETP treatment.
+- Water reuse.
+- Water discharge.
+- Water losses.
+
+Wastewater:
+
+- pH.
+- BOD.
+- COD.
+- TSS.
+- TDS.
+- Temperature.
+- Applicable heavy metals.
+- Lab reports.
+- ETP maintenance.
+- Discharge compliance.
+
+Solid Waste:
+
+- Textile waste.
+- Chemical waste.
+- Plastic.
+- Paper.
+- Cardboard.
+- Recycling.
+- Reuse.
+- Landfill.
+- Incineration.
+- Hazardous waste disposal.
+
+Energy:
+
+- Grid electricity.
+- Solar.
+- Renewable energy.
+- Diesel.
+- Natural gas.
+- LPG.
+- Energy consumption per garment.
+
+Air Pollution:
+
+- PM.
+- NOx.
+- SOx.
+- VOCs.
+- Boiler and generator emissions.
+
+All calculations must be reproducible and supported by methodology, units, source, reporting period, and evidence.
+
+Keep factory-level and product-level ESG information separate.
+
+## 5.7 Workers' Rights and Social Compliance
+
+Implement:
+
+- Workforce information.
+- Wage compliance.
+- Working hours.
+- Overtime.
+- Child labour prevention.
+- Forced labour risk monitoring.
+- Occupational health and safety.
+- Fire safety.
+- Building safety.
+- Accident records.
+- Discrimination monitoring.
+- Harassment complaints.
+- Freedom of association.
+- Worker grievance management.
+- Anonymous complaint submission.
+- Social audit.
+- Corrective Action Plans.
+- Re-audits.
+
+Support relevant ILO standards, Bangladesh labour requirements, amfori BSCI, WRAP, SA8000, and SMETA where applicable.
+
+Protect worker privacy and sensitive information.
+
+Never claim actual compliance without supporting evidence.
+
+## 5.8 Governance and Ethics
+
+Implement:
+
+- Anti-corruption policies.
+- Anti-bribery policies.
+- Supplier code of conduct.
+- Conflict of interest.
+- Whistleblower protection.
+- Internal audits.
+- Data protection.
+- Management reviews.
+- Corrective actions.
+
+## 5.9 Document and Certificate Management
+
+Support:
+
+- GOTS.
+- OCS.
+- GRS.
+- RCS.
+- OEKO-TEX.
+- Better Cotton-related documents.
+- WRAP.
+- BSCI.
+- SA8000.
+- SMETA.
+- Scope Certificates.
+- Transaction Certificates.
+- SDS.
+- Lab reports.
+- Invoices.
+- Shipping documents.
+- Audit reports.
+
+Implement secure upload, expiry tracking, review, verification, versioning, and access restrictions.
+
+## 5.10 Chemical Compliance
+
+Implement:
+
+- Chemical inventory.
+- CAS numbers.
+- SDS.
+- Chemical usage.
+- REACH-related compliance.
+- RSL/MRSL.
+- Restricted substances.
+- ZDHC-related information.
+- Chemical testing.
+- Compliance alerts.
+
+## 5.11 Quality and Durability
+
+Implement fabric and garment testing:
+
+- Strength.
+- GSM.
+- Colour fastness.
+- Shrinkage.
+- Pilling.
+- Abrasion.
+- Seam strength.
+- Stitch quality.
+- Zipper durability.
+- Washing durability.
+
+## 5.12 Care, Repair and Recycling
+
+Store washing, drying, ironing, repair, reuse, disassembly, recycling, and disposal instructions.
+
+## 5.13 Digital Product Passport Engine
+
+Generate persistent digital passports containing:
+
+- Product identity.
+- Manufacturer.
+- Material composition.
+- Origin.
+- Supply chain.
+- Production.
+- Environmental data.
+- Relevant certificates.
+- Durability.
+- Care.
+- Repair.
+- Recycling.
+- Verification.
+- Version history.
+
+Support model, batch, and item-level identification.
+
+## 5.14 QR and NFC Management
+
+Implement:
+
+- Unique passport identifiers.
+- QR generation.
+- QR download.
+- Printable labels.
+- Bulk QR generation.
+- Persistent URLs.
+- NFC tag registration.
+- Tag mapping.
+- Scan analytics.
+
+## 5.15 Public Consumer Portal
+
+Create mobile-first QR landing pages showing only authorized public information.
+
+Never expose private supplier, commercial, worker, or financial data.
+
+## 5.16 Verification and Audit
+
+Implement:
+
+- Verification workflows.
+- Evidence tracking.
+- Approval and rejection.
+- Reviewer comments.
+- Audit logs.
+- Change history.
+- Data versioning.
+
+## 5.17 Regulatory Compliance Engine
+
+Support configurable requirements for:
+
+- EU ESPR.
+- Applicable textile DPP delegated requirements.
+- Relevant REACH requirements.
+- Bangladesh labour and environmental regulations.
+- Buyer-specific compliance requirements.
+
+Do not hardcode unfinalized requirements as mandatory.
+
+Keep legal requirements, voluntary certifications, and buyer requirements separate.
+
+Do not assume every garment requires an EU Declaration of Conformity.
+
+Keep EU DPP Registry registration and full passport data hosting separate. Implement registry integration only when official technical access and applicable requirements are available.
+
+## 5.18 Analytics and Reports
+
+Provide role-specific dashboards and downloadable reports.
+
+Formats:
+
+- PDF.
+- Excel.
+- CSV.
+- JSON.
+- XML where appropriate.
+
+## 5.19 ERP Integration
+
+Prepare adapter-based integration for:
+
+- SAP.
+- Oracle.
+- Microsoft Dynamics.
+- Odoo.
+
+Use actual credentials and APIs for real integrations. Never fake successful connectivity.
+
+## 5.20 Notifications
+
+Implement:
+
+- In-app.
+- Email.
+- Optional SMS.
+
+Use an extensible notification architecture.
+
+## 5.21 Subscription and Billing
+
+Implement configurable:
+
+- Starter.
+- Professional.
+- Enterprise.
+
+Support trials, renewal, invoices, limits, upgrades, and downgrades.
+
+Keep pricing configurable.
+
+---
+
+# PART 6: DATABASE DESIGN
+
+Use PostgreSQL and create normalized relational tables.
+
+Required major entities include:
+
+- User.
+- Role.
+- Permission.
+- Company.
+- CompanyMembership.
+- Factory.
+- Supplier.
+- Product.
+- ProductVariant.
+- ProductBatch.
+- Material.
+- FibreComposition.
+- ProductComponent.
+- SupplierRelationship.
+- SupplyChainStage.
+- MaterialTransaction.
+- ProductionRecord.
+- Shipment.
+- CarbonRecord.
+- EmissionFactor.
+- WaterRecord.
+- WastewaterRecord.
+- ETPRecord.
+- WasteRecord.
+- EnergyRecord.
+- AirEmissionRecord.
+- WorkerComplianceRecord.
+- WageComplianceRecord.
+- WorkingHourRecord.
+- SafetyInspection.
+- Grievance.
+- SocialAudit.
+- CorrectiveAction.
+- Chemical.
+- ChemicalUsage.
+- Certificate.
+- TransactionCertificate.
+- Document.
+- LabReport.
+- ProductTest.
+- DigitalProductPassport.
+- PassportVersion.
+- PassportIdentifier.
+- QRCode.
+- NFCTag.
+- VerificationRequest.
+- AuditLog.
+- Notification.
+- Subscription.
+- Invoice.
+- RegulatoryRule.
+- ComplianceAssessment.
+
+Use:
+
+- UUIDs where appropriate.
+- Proper relationships.
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Timestamps.
+- Audit fields.
+- Tenant-aware constraints.
+- Flyway migrations.
+
+Do not store all business data in one huge JSON column.
+
+Create:
+
+- DATABASE_DESIGN.md.
+- ER_DIAGRAM.md.
+- Database migration files.
+
+---
+
+# PART 7: FRONTEND REQUIREMENTS
+
+Create a modern enterprise SaaS dashboard.
+
+Main navigation:
+
+1. Dashboard.
+2. Company Management.
+3. User Management.
+4. Product Management.
+5. Material Management.
+6. Supply Chain Traceability.
+7. Production Management.
+8. Supplier Management.
+9. Sustainability.
+10. Carbon Management.
+11. Water and Wastewater.
+12. Waste Management.
+13. Worker Rights.
+14. Social Compliance.
+15. Governance.
+16. Certificates.
+17. Chemical Compliance.
+18. Quality Testing.
+19. Digital Product Passport.
+20. QR and NFC.
+21. Verification.
+22. Regulatory Compliance.
+23. Reports.
+24. Integrations.
+25. Notifications.
+26. Subscription.
+27. Support.
+28. Settings.
+
+Requirements:
+
+- Role-specific dashboard.
+- Functional forms.
+- Tables.
+- Search.
+- Filters.
+- Pagination.
+- Validation.
+- Charts.
+- Loading states.
+- Error states.
+- Responsive design.
+- API integration.
+
+No fake buttons.
+
+No static mock dashboard presented as live data.
+
+---
+
+# PART 8: SECURITY
+
+Implement:
+
+- Spring Security.
+- JWT authentication.
+- Refresh token handling.
+- BCrypt.
+- RBAC.
+- Multi-tenant isolation.
+- Secure file uploads.
+- File validation.
+- Rate limiting.
+- CORS.
+- Input validation.
+- Secure password reset.
+- Audit logging.
+- Sensitive information protection.
+- Environment-based configuration.
+- HTTPS-ready deployment.
+
+Test cross-company access attempts and unauthorized API requests.
+
+---
+
+# PART 9: OOP VERIFICATION AND PROOF
+
+THIS SECTION IS MANDATORY AND MUST NOT BE SKIPPED.
+
+You must prove that all required OOP concepts exist in actual Java source code.
+
+Create a document named:
+
+**OOP_CONCEPTS_DOCUMENTATION.md**
+
+For every OOP concept, include:
+
+1. Concept name.
+2. Java source file path.
+3. Class or interface name.
+4. Relevant method or constructor.
+5. Actual code example.
+6. Explanation of implementation.
+7. Business use case.
+8. Verification result.
+
+Create an OOP verification checklist.
+
+| OOP Concept | Required Evidence |
+|---|---|
+| Class and Object | Actual instantiated business classes |
+| Encapsulation | Private fields and controlled access |
+| Inheritance | Parent and child classes |
+| Polymorphism | Overloaded and overridden methods |
+| Abstraction | Abstract classes and methods |
+| Interface | Implemented interfaces |
+| Constructor | Parameterized constructors |
+| Constructor Overloading | Multiple valid constructors |
+| Method Overloading | Same method name with different parameters |
+| Method Overriding | Overridden parent/interface methods |
+| this | Actual constructor or field usage |
+| super | Parent constructor or method invocation |
+| static | Useful class-level members |
+| final | Constants or restricted inheritance/overriding |
+| Access Modifiers | Correct visibility |
+| Association | Related independent objects |
+| Aggregation | Independently managed related objects |
+| Composition | Lifecycle-dependent objects |
+| Collections | Real business collections |
+| Generics | Generic types and methods |
+| Enum | Fixed business categories |
+| Exception Handling | Custom and global exception handling |
+| Nested Classes | Meaningful nested types where appropriate |
+| SOLID | Actual design evidence |
+| Design Patterns | Working implementations |
+
+Additional requirements:
+
+- Create unit tests for important OOP implementations.
+- Run the tests.
+- Report passed and failed checks.
+- Identify missing concepts.
+- Fix missing implementations.
+- Update documentation after fixing.
+
+Do not mark a concept as completed just because its name appears in a class or document.
+
+The implementation must demonstrate the concept through real behavior.
+
+If a concept is intentionally not suitable for a production module, implement it in a small, meaningful, isolated demonstration within the project and explain why it is not used in the main business domain.
+
+The goal is to achieve complete coverage of the specified Java OOP syllabus without damaging production architecture.
+
+---
+
+# PART 10: TESTING
+
+Implement actual automated tests.
+
+Backend:
+
+- Unit tests.
+- Service tests.
+- Repository tests.
+- Controller tests.
+- Authentication tests.
+- Authorization tests.
+- Tenant isolation tests.
+- OOP behavior tests.
+- Carbon calculation tests.
+- Water calculation tests.
+- Passport generation tests.
+- Document validation tests.
+
+Frontend:
+
+- Component tests.
+- Form validation tests.
+- Authentication flow tests.
+- API integration tests.
+
+Run:
+
+- mvn clean test.
+- mvn clean package.
+- npm install.
+- npm run build.
+
+Fix actual errors before reporting success.
+
+Do not claim successful testing if the tests were not executed.
+
+---
+
+# PART 11: DEVELOPMENT WORKFLOW
+
+You must work directly inside the current Antigravity workspace.
+
+## Step 1: Inspect Workspace
+
+- Check existing files.
+- Understand the project structure.
+- Preserve useful work.
+- Avoid overwriting unrelated files.
+
+## Step 2: Create Architecture
+
+Create:
+
+- README.md.
+- SYSTEM_ARCHITECTURE.md.
+- DATABASE_DESIGN.md.
+- ER_DIAGRAM.md.
+- API_DOCUMENTATION.md.
+- DEVELOPMENT_ROADMAP.md.
+- OOP_CONCEPTS_DOCUMENTATION.md.
+
+## Step 3: Build Backend
+
+Implement the Java Spring Boot application completely for the active development phase.
+
+## Step 4: Build Frontend
+
+Implement React pages and connect them to actual REST APIs.
+
+## Step 5: Database Integration
+
+Configure PostgreSQL and Flyway migrations.
+
+## Step 6: Testing
+
+Execute tests and fix failures.
+
+## Step 7: Docker
+
+Create:
+
+- Backend Dockerfile.
+- Frontend Dockerfile where appropriate.
+- docker-compose.yml.
+- .env.example.
+
+## Step 8: Final Verification
+
+Verify that:
+
+- Backend starts.
+- Frontend starts.
+- Database connects.
+- Login works.
+- Role permissions work.
+- Company registration works.
+- Product creation works.
+- Supplier creation works.
+- Supply chain records persist.
+- ESG data persists.
+- Documents upload successfully.
+- Passport generation works.
+- QR links resolve correctly.
+- Public/private data separation works.
+- Tests execute successfully.
+- Builds complete successfully.
+
+---
+
+# PART 12: IMPLEMENTATION PHASES
+
+Do not attempt to create all modules as empty placeholders.
+
+Build working functionality incrementally.
+
+Phase 1: Core MVP
+
+- Authentication.
+- Authorization.
+- User management.
+- Company management.
+- Factory management.
+- Buyer management.
+- Supplier management.
+- Product management.
+- Material management.
+- Supply chain traceability.
+- Document management.
+- Basic verification.
+- DPP engine.
+- QR generation.
+- Public passport.
+
+Phase 2: Environmental Management
+
+- Carbon.
+- Water.
+- Wastewater.
+- ETP.
+- Waste.
+- Energy.
+- Air pollution.
+- Chemical management.
+- Quality testing.
+
+Phase 3: Social and Governance
+
+- Worker rights.
+- Wages.
+- Working hours.
+- Child labour prevention.
+- Forced labour risk.
+- Safety.
+- Grievance.
+- Social audit.
+- Governance.
+- Corrective actions.
+
+Phase 4: Enterprise Features
+
+- Advanced analytics.
+- Regulatory engine.
+- ERP integrations.
+- APIs.
+- NFC.
+- Subscription and billing.
+- Advanced reports.
+- EU registry integration when officially available and applicable.
+
+At the end of each phase, run tests and update the documentation.
+
+---
+
+# PART 13: FINAL DELIVERABLES
+
+The workspace must contain:
+
+1. Java Spring Boot backend.
+2. React frontend.
+3. PostgreSQL database design.
+4. Flyway migrations.
+5. JWT authentication.
+6. Role-based authorization.
+7. Multi-tenant architecture.
+8. Supply chain traceability.
+9. Environmental management.
+10. Social compliance.
+11. Governance.
+12. Document management.
+13. DPP engine.
+14. QR and NFC architecture.
+15. Public DPP portal.
+16. Verification and audit.
+17. Analytics.
+18. Reports.
+19. Automated tests.
+20. Docker configuration.
+21. README.
+22. API documentation.
+23. Database documentation.
+24. OOP documentation.
+25. Development and deployment instructions.
+
+Final report must state:
+
+- Completed modules.
+- Incomplete modules.
+- OOP concepts implemented.
+- OOP concepts verified.
+- Backend build result.
+- Frontend build result.
+- Database status.
+- Test results.
+- Known issues.
+- Remaining integrations.
+- Exact commands to run the application.
+
+---
+
+# FINAL EXECUTION INSTRUCTIONS
+
+Start by inspecting the existing workspace.
+
+Then create the architecture and actual project files.
+
+Implement the application incrementally.
+
+Do not stop after planning.
+
+Do not merely output source code in chat.
+
+Create and modify the actual files in the workspace.
+
+Implement all specified OOP concepts in meaningful Java code.
+
+Verify every OOP concept with source-code evidence and tests.
+
+Build the frontend and backend.
+
+Connect the database.
+
+Run the application.
+
+Execute tests.
+
+Fix errors.
+
+Document the actual implementation.
+
+Never claim that a feature is complete unless it works and has been verified.
+
+The final result must be a functional, maintainable, extensible, enterprise-oriented SaaS platform built with Java Spring Boot and React.

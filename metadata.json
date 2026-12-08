@@ -1,0 +1,6 @@
+{
+  "name": "Garment Passport",
+  "description": "Enterprise Digital Product Passport, multi-tier supply chain traceability, ESG accounting, and social compliance platform for the global garment and textile industry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
